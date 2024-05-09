@@ -1,0 +1,2 @@
+Welcome to the algorithms wiki!
+;eyywuyuyeuueyrteu7288974987782897889
